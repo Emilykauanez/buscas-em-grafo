@@ -1,0 +1,127 @@
+PROMPTS DE IA UTILIZADOS NO DESENVOLVIMENTO DO TRABALHO
+
+Trabalho: Buscas em Grafos - Implementação de BFS e DFS Aluno(a): Emilly
+Kauane da Silva Machado Disciplina: Estrutura de Dados e Programação
+Orientada a Objetos Professor: Prof. Dr. Bruno Vicente
+
+FERRAMENTA 1: ChatGPT (OpenAI, GPT-5.5)
+
+Uso: apoio na implementação inicial da classe Grafo e dos métodos de
+busca em largura (BFS) e busca em profundidade (DFS) de travessia
+completa.
+
+Prompt 1
+
+Objetivo: Compreender o enunciado do trabalho.
+
+  Analise o enunciado do projeto e explique detalhadamente os requisitos
+  solicitados. Oriente o desenvolvimento passo a passo, sem apresentar
+  toda a solução de uma vez.
+
+Prompt 2
+
+Objetivo: Estudo do conteúdo.
+
+  Explique o conceito de grafos, vértices, arestas, matriz de
+  adjacência, grafos direcionados e não direcionados, busca em largura
+  (BFS) e busca em profundidade (DFS), de forma didática.
+
+Prompt 3
+
+Objetivo: Implementação da estrutura do projeto.
+
+  Auxilie na implementação da classe Vertice em Java.
+
+Prompt 4
+
+Objetivo: Desenvolvimento do grafo.
+
+  Explique e auxilie na implementação dos métodos para adicionar
+  vértices e arestas ao grafo.
+
+Prompt 5
+
+Objetivo: Implementação do algoritmo BFS.
+
+  Explique detalhadamente o funcionamento do algoritmo BFS e auxilie na
+  implementação em Java, utilizando fila, de forma que percorra todos os
+  nós a partir de um vértice de origem e retorne a ordem de visitação
+  como texto.
+
+Prompt 6
+
+Objetivo: Implementação do algoritmo DFS.
+
+  Explique detalhadamente o funcionamento do algoritmo DFS e auxilie na
+  implementação em Java, utilizando recursão, de forma que percorra
+  todos os nós a partir de um vértice de origem e retorne a ordem de
+  visitação como texto.
+
+FERRAMENTA 2: Claude (Anthropic, Claude Sonnet 5)
+
+Uso: correção de bugs na classe Grafo, implementação dos métodos de
+busca de caminho entre dois nós (A e B), criação da exceção customizada
+e desenvolvimento da interface gráfica em Java Swing.
+
+Prompt 1
+
+Objetivo: Desenvolvimento da interface gráfica.
+
+  Auxilie na implementação de uma interface gráfica em Java Swing para
+  um grafo não direcionado. A interface deve permitir montar ou carregar
+  um grafo, selecionar os nós de origem e destino, executar as buscas em
+  largura (BFS) e profundidade (DFS), visualizar os caminhos encontrados
+  e tratar entradas inválidas utilizando tratamento de exceções.
+  Seguirei enviando as classes do projeto para adaptação.
+
+Prompt 2
+
+Objetivo: Implementação da busca de caminho utilizando BFS.
+
+  Implemente um método utilizando o algoritmo BFS que encontre o caminho
+  entre um nó de origem e um nó de destino, retornando a sequência de
+  vértices do menor caminho em formato de texto.
+
+Prompt 3
+
+Objetivo: Implementação da busca de caminho utilizando DFS.
+
+  Implemente um método utilizando o algoritmo DFS com recursão para
+  encontrar um caminho entre um nó de origem e um nó de destino,
+  realizando backtracking quando necessário e retornando o caminho
+  encontrado em formato de texto.
+
+Prompt 4
+
+Objetivo: Implementação de método auxiliar para DFS.
+
+  Implemente um método auxiliar recursivo para apoiar a busca em
+  profundidade, realizando o backtracking quando um ramo não levar ao
+  destino.
+
+Prompt 5
+
+Objetivo: Reconstrução do caminho encontrado pelo BFS.
+
+  Implemente um método auxiliar responsável por reconstruir o caminho
+  encontrado pela busca em largura, utilizando as informações
+  armazenadas durante a execução do algoritmo.
+
+Prompt 6
+
+Objetivo: Tratamento de exceções.
+
+  Crie uma exceção customizada para indicar que um vértice informado não
+  existe no grafo e adapte os métodos para utilizá-la no tratamento de
+  erros.
+
+Observações
+
+As ferramentas de Inteligência Artificial foram utilizadas como apoio ao
+estudo, compreensão dos conceitos, implementação de partes específicas
+do projeto e correção de problemas durante o desenvolvimento.
+
+Os trechos de código gerados ou sugeridos por IA estão identificados
+diretamente no código-fonte por meio de comentários (ex.:
+// [IA] Método sugerido por IA (Claude)...), conforme exigido no item 6
+do trabalho avaliativo.
